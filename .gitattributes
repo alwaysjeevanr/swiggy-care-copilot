@@ -1,0 +1,15 @@
+* text=auto eol=lf
+*.bat text eol=crlf
+*.cmd text eol=crlf
+*.pkl binary
+*.joblib binary
+*.npy binary
+*.npz binary
+*.parquet binary
+*.sqlite binary
+*.png binary
+*.jpg binary
+*.pdf binary
+*.zip binary
+# Preserve generator output byte for byte while allowing readable diffs.
+/data/raw/** -text !eol
